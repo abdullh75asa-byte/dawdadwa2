@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="README.md" />
+    <None Include="build.bat" />
+    <None Include="run.bat" />
+    <None Include="sigs.ini" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="CMakeLists.txt" />
+    <Text Include="key.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{17a2fd55-0ee2-4c24-86a1-41bd205a1ca8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\dll">
+      <UniqueIdentifier>{225314f4-e98b-4bee-9f1c-87813d83e3b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\injector">
+      <UniqueIdentifier>{9eb6cb7b-5b6f-441b-b611-83c86e2ad38a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="lua.h">
+      <Filter>src\dll</Filter>
+    </ClInclude>
+    <ClInclude Include="overlay.h">
+      <Filter>src\dll</Filter>
+    </ClInclude>
+    <ClInclude Include="payloads.h">
+      <Filter>src\dll</Filter>
+    </ClInclude>
+    <ClInclude Include="menu.h">
+      <Filter>src\dll</Filter>
+    </ClInclude>
+    <ClInclude Include="config.h">
+      <Filter>src\dll</Filter>
+    </ClInclude>
+    <ClInclude Include="auth.h">
+      <Filter>src\dll</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="lua.cpp">
+      <Filter>src\dll</Filter>
+    </ClCompile>
+    <ClCompile Include="overlay.cpp">
+      <Filter>src\dll</Filter>
+    </ClCompile>
+    <ClCompile Include="menu.cpp">
+      <Filter>src\dll</Filter>
+    </ClCompile>
+    <ClCompile Include="config.cpp">
+      <Filter>src\dll</Filter>
+    </ClCompile>
+    <ClCompile Include="auth.cpp">
+      <Filter>src\dll</Filter>
+    </ClCompile>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>src\dll</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>src\injector</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
